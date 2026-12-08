@@ -1,0 +1,13 @@
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.10
+alembic==1.20.1
+pydantic==2.14.4
+pydantic-settings==2.16.4
+PyJWT==2.15.1
+bcrypt==5.1.0
+scikit-learn==1.9.1
+numpy==2.5.5
+joblib==1.6.0
+# PostgreSQL driver, used when SENTINEL_DATABASE_URL points at postgresql+psycopg://
+psycopg[binary]>=3.2
