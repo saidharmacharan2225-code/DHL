@@ -9,7 +9,7 @@ COPY alembic.ini pyproject.toml ./
 COPY alembic ./alembic
 COPY app ./app
 
-RUN useradd --create-home --uid 10001 sentinel && mkdir -p /data && chown sentinel /data
+RUN useradd --create-home --uid 10001 sentinel && mkdir -p /data/models && chown -R sentinel /data
 USER sentinel
 ENV SENTINEL_MODEL_DIR=/data/models SENTINEL_DATABASE_URL=sqlite:////data/sentinel.db
 EXPOSE 8100
